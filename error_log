@@ -1,0 +1,79 @@
+[04-Oct-2018 07:31:57 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/bidding_report.php on line 159
+[06-Oct-2018 15:51:22 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/bidding_report.php on line 159
+[06-Oct-2018 15:51:53 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/bidding_report.php on line 159
+[06-Oct-2018 15:51:55 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/bidding_report.php on line 159
+[09-Oct-2018 05:33:25 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/bidding_report.php on line 159
+[31-Oct-2018 09:13:29 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[31-Oct-2018 09:17:27 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[31-Oct-2018 10:15:18 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[05-Nov-2018 05:30:14 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[05-Nov-2018 05:30:24 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[05-Nov-2018 05:30:28 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[06-Nov-2018 05:22:19 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[06-Nov-2018 05:22:29 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[06-Nov-2018 05:22:33 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[06-Nov-2018 05:22:38 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[06-Nov-2018 05:22:43 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[09-Nov-2018 05:23:21 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[09-Nov-2018 05:23:58 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[11-Nov-2018 17:55:46 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[11-Nov-2018 17:55:56 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[11-Nov-2018 18:09:51 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[12-Nov-2018 04:34:18 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[12-Nov-2018 05:40:25 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[12-Nov-2018 05:42:13 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[12-Nov-2018 05:51:22 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getBids1() in /home/missuls5/public_html/newmis/application/controllers/Time_sheet.php on line 168
+[28-Dec-2018 10:33:03 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 52428800 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 05:52:33 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[02-Jan-2019 05:54:14 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[02-Jan-2019 06:36:07 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49577984 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 06:36:26 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49561600 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 06:37:26 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49577984 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 06:37:59 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49561600 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 06:38:29 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49561600 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 06:39:18 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49577984 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 06:39:36 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49561600 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 06:39:44 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49577984 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 06:39:58 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49561600 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[02-Jan-2019 06:40:16 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49561600 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[03-Jan-2019 05:10:22 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[03-Jan-2019 05:10:45 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[07-Jan-2019 09:53:27 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[07-Jan-2019 09:53:55 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[07-Jan-2019 09:55:19 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[07-Jan-2019 10:04:07 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49807360 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[07-Jan-2019 11:06:29 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[07-Jan-2019 11:21:24 Etc/GMT] PHP Fatal error:  Allowed memory size of 268435456 bytes exhausted (tried to allocate 49807360 bytes) in /home/missuls5/public_html/newmis/system/core/Exceptions.php on line 271
+[16-Jan-2019 06:46:37 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/kpi_support_report.php on line 51
+[16-Jan-2019 06:47:08 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/kpi_support_report.php on line 51
+[18-Jan-2019 10:15:04 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[19-Jan-2019 07:03:04 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:21:39 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:26:18 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:29:59 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:30:08 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:31:15 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:33:19 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:34:28 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:39:11 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:46:15 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 06:56:23 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[21-Jan-2019 07:00:34 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[22-Jan-2019 06:21:07 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[25-Jan-2019 09:58:00 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[07-Feb-2019 08:01:26 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/kpi_support_report.php on line 51
+[14-Feb-2019 12:32:56 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[14-Feb-2019 12:33:09 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[16-Feb-2019 05:51:03 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[16-Feb-2019 15:05:36 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getallBids_year() in /home/missuls5/public_html/newmis/application/controllers/Bidding.php on line 907
+[16-Feb-2019 15:05:41 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getallBids_year() in /home/missuls5/public_html/newmis/application/controllers/Bidding.php on line 907
+[16-Feb-2019 15:25:20 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getallBids_year() in /home/missuls5/public_html/newmis/application/controllers/Bidding.php on line 907
+[16-Feb-2019 15:32:22 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[18-Feb-2019 05:01:27 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getallBids_year() in /home/missuls5/public_html/newmis/application/controllers/Bidding.php on line 907
+[18-Feb-2019 06:00:28 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/time_sheet.php on line 54
+[18-Feb-2019 06:00:43 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getallBids_year() in /home/missuls5/public_html/newmis/application/controllers/Bidding.php on line 907
+[18-Feb-2019 06:00:53 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getallBids_year() in /home/missuls5/public_html/newmis/application/controllers/Bidding.php on line 907
+[18-Feb-2019 06:09:02 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getallBids_year() in /home/missuls5/public_html/newmis/application/controllers/Bidding.php on line 907
+[18-Feb-2019 06:09:55 Etc/GMT] PHP Fatal error:  Call to undefined method mis_allopp_model::getallBids_year() in /home/missuls5/public_html/newmis/application/controllers/Bidding.php on line 907
+[18-Oct-2019 08:59:38 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/kpi_support_report.php on line 51
+[29-Oct-2019 10:40:22 Etc/GMT] PHP Fatal error:  Call to a member function result() on a non-object in /home/missuls5/public_html/newmis/application/views/kpi_support_report.php on line 51
